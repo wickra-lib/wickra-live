@@ -105,10 +105,10 @@ void props
 .rm { background: none; border: none; color: inherit; cursor: pointer; font-size: 18px; opacity: 0.5; line-height: 1; padding: 0 2px; }
 .rm:hover { opacity: 1; color: #ef4444; }
 .meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 3px; }
-.sub { font-size: 10.5px; opacity: 0.55; white-space: nowrap; }
+.sub { font-size: 12px; opacity: 0.55; white-space: nowrap; }
 .controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .color { width: 26px; height: 22px; padding: 0; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); cursor: pointer; }
-.width { padding: 2px 4px; font-size: 11px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: inherit; }
+.width { padding: 2px 4px; font-size: 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: inherit; }
 .params { display: flex; gap: 4px; flex-wrap: wrap; }
 .params input {
   width: 56px; padding: 3px 5px; font-size: 12px; border: 1px solid var(--line);
