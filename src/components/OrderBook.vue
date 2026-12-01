@@ -49,9 +49,9 @@ function pct(size: number): string {
 <style scoped>
 .ob { border-top: 1px solid var(--line); padding: 6px 10px 8px; }
 .ob-head { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
-.imb { font-weight: 500; font-size: 11px; }
+.imb { font-weight: 500; font-size: 12px; }
 .imb.up { color: #22c55e; } .imb.down { color: #ef4444; }
-.lvl { position: relative; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; font-size: 11.5px; padding: 1px 4px; }
+.lvl { position: relative; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; font-size: 12px; padding: 1px 4px; }
 .bar { position: absolute; right: 0; top: 0; bottom: 0; opacity: 0.16; }
 .ask .bar { background: #ef4444; } .bid .bar { background: #22c55e; }
 .ask .px { color: #ef4444; } .bid .px { color: #22c55e; }

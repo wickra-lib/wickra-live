@@ -3,14 +3,58 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wickra Live — 515 streaming indicators, in your browser</title>
-    <meta
-      name="description"
-      content="All 515 Wickra technical indicators computed live over real Binance market data, 100% in your browser. Zero backend, zero API key — powered by wickra-wasm."
-    />
+    <title>Wickra Live — 515 technical indicators on live market data</title>
+    <!-- seo: begin -->
+    <meta name="description" content="All 515 Wickra technical indicators computed live over real Binance market data in your browser — no backend, no API key, powered by wickra-wasm." />
+    <link rel="canonical" href="https://live.wickra.org/" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wickra" />
+    <meta property="og:url" content="https://live.wickra.org/" />
+    <meta property="og:title" content="Wickra Live — 515 technical indicators on live market data" />
+    <meta property="og:description" content="All 515 Wickra technical indicators computed live over real Binance market data in your browser — no backend, no API key, powered by wickra-wasm." />
+    <meta property="og:image" content="https://wickra.org/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Wickra — streaming-first technical indicators." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Wickra Live — 515 technical indicators on live market data" />
+    <meta name="twitter:description" content="All 515 Wickra technical indicators computed live over real Binance market data in your browser — no backend, no API key, powered by wickra-wasm." />
+    <meta name="twitter:image" content="https://wickra.org/og-card.jpg" />
+    <meta name="twitter:image:alt" content="Wickra — streaming-first technical indicators." />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Wickra Live", "url": "https://live.wickra.org/", "description": "All 515 Wickra technical indicators computed live over real Binance market data in your browser — no backend, no API key, powered by wickra-wasm.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web browser", "browserRequirements": "Requires JavaScript and WebAssembly", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Wickra", "url": "https://wickra.org/"}, "about": {"@id": "https://wickra.org/#software"}}</script>
+    <style>
+      /* The page's own words, below the app: what it is and where it comes from. */
+      .wk-about { max-width: 960px; margin: 48px auto 32px; padding: 0 20px; font: 15px/1.6 system-ui, sans-serif; }
+      .wk-about h1 { font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
+      .wk-about p { margin: 0 0 10px; }
+      .wk-about ul { display: flex; flex-wrap: wrap; gap: 4px 18px; list-style: none; padding: 0; margin: 0; }
+      .wk-about a { display: inline-block; padding: 6px 0; color: inherit; }
+      /* Touch screens: controls a finger can hit. */
+      @media (pointer: coarse) {
+        #app button, #app select, #app input:not([type="checkbox"]):not([type="radio"]) { min-height: 48px; }
+        #app footer a { display: inline-block; padding: 14px 4px; }
+      }
+    </style>
+    <!-- seo: end -->
   </head>
   <body>
     <div id="app"></div>
+    <section class="wk-about" aria-labelledby="wk-about-title">
+      <h1 id="wk-about-title">Wickra Live: 515 technical indicators on live market data, in your browser</h1>
+      <p>Pick any of the indicators and watch it update tick by tick over a real Binance feed. Everything runs in this page: the <a href="https://www.npmjs.com/package/wickra-wasm">wickra-wasm</a> package, the same Rust core as the native libraries, compiled to WebAssembly. No server, no account, no API key.</p>
+      <nav aria-label="Wickra">
+        <ul>
+          <li><a href="https://wickra.org">Wickra — the indicator library</a></li>
+          <li><a href="https://docs.wickra.org">Documentation</a></li>
+          <li><a href="https://docs.wickra.org/Indicators-Overview">Indicator catalogue</a></li>
+          <li><a href="https://github.com/wickra-lib/wickra-live">Source on GitHub</a></li>
+        </ul>
+      </nav>
+    </section>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
