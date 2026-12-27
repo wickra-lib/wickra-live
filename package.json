@@ -15,15 +15,15 @@
     "node": ">=22"
   },
   "dependencies": {
-    "lightweight-charts": "^5.2.1",
-    "vue": "^3.5.44",
+    "lightweight-charts": "^5.3.0",
+    "vue": "^3.5.46",
     "wickra-wasm": "^2.2.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.0.11",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5",
+    "vite": "^8.3.8",
     "vite-plugin-wasm": "^3.6.0",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.3.14"
   }
 }
