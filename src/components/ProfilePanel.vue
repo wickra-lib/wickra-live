@@ -90,7 +90,7 @@ function pct(v: number, max: number): string {
 .profile { background: var(--bg); padding: 6px 10px 8px; min-width: 0; }
 .p-head { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
 .p-rows { display: flex; flex-direction: column; gap: 1px; }
-.p-row { display: grid; grid-template-columns: 52px 1fr; gap: 6px; align-items: center; font-variant-numeric: tabular-nums; font-size: 11px; }
+.p-row { display: grid; grid-template-columns: 52px 1fr; gap: 6px; align-items: center; font-variant-numeric: tabular-nums; font-size: 12px; }
 .p-row.poc { background: rgba(56, 189, 248, 0.12); }
 .p-label { opacity: 0.7; text-align: right; }
 .p-track { position: relative; height: 11px; background: rgba(148, 163, 184, 0.08); border-radius: 2px; overflow: hidden; }

@@ -58,9 +58,9 @@ const buyShare = computed(() => {
 <style scoped>
 .tape { border-top: 1px solid var(--line); padding: 6px 10px 8px; }
 .tape-head { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
-.flow { font-weight: 500; font-size: 11px; }
+.flow { font-weight: 500; font-size: 12px; }
 .flow.up { color: #22c55e; } .flow.down { color: #ef4444; }
-.trow { position: relative; display: grid; grid-template-columns: 1fr auto auto; gap: 8px; font-variant-numeric: tabular-nums; font-size: 11.5px; padding: 1px 4px; }
+.trow { position: relative; display: grid; grid-template-columns: 1fr auto auto; gap: 8px; font-variant-numeric: tabular-nums; font-size: 12px; padding: 1px 4px; }
 .bar { position: absolute; right: 0; top: 0; bottom: 0; opacity: 0.16; }
 .buy .bar { background: #22c55e; } .sell .bar { background: #ef4444; }
 .buy .px { color: #22c55e; } .sell .px { color: #ef4444; }

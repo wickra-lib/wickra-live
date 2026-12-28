@@ -1,0 +1,13 @@
+# Wickra Live
+
+> All 515 Wickra technical indicators computed live over real Binance market data in your browser — no backend, no API key, powered by wickra-wasm.
+
+Pick any of the indicators and watch it update tick by tick over a real Binance feed. Everything runs in this page: the wickra-wasm (https://www.npmjs.com/package/wickra-wasm) package, the same Rust core as the native libraries, compiled to WebAssembly. No server, no account, no API key.
+
+## Links
+
+- [Wickra — the indicator library](https://wickra.org)
+- [Documentation](https://docs.wickra.org)
+- [Indicator catalogue](https://docs.wickra.org/Indicators-Overview)
+- [Source on GitHub](https://github.com/wickra-lib/wickra-live)
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library and every product built on it.

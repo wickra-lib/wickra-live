@@ -70,17 +70,17 @@ function feedTag(e: Entry): string {
 .picker { display: flex; flex-direction: column; height: 100%; min-height: 0; flex: 1; }
 .picker-head { padding: 8px; border-bottom: 1px solid var(--line); }
 .picker-head input { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg2); color: inherit; font-size: 16px; }
-.count { display: block; font-size: 11px; opacity: 0.6; margin-top: 4px; }
+.count { display: block; font-size: 12px; opacity: 0.6; margin-top: 4px; }
 .picker-list { overflow-y: auto; flex: 1; min-height: 0; -webkit-overflow-scrolling: touch; }
 .grp { border-bottom: 1px solid var(--line); }
 .summary { display: flex; align-items: center; gap: 6px; width: 100%; text-align: left; background: none; border: none; color: inherit; cursor: pointer; padding: 8px 10px; font-weight: 600; font-size: 13px; }
-.caret { display: inline-block; transition: transform 0.12s; opacity: 0.6; font-size: 11px; }
+.caret { display: inline-block; transition: transform 0.12s; opacity: 0.6; font-size: 12px; }
 .caret.open { transform: rotate(90deg); }
-.fam-count { opacity: 0.5; font-weight: 400; font-size: 11px; }
+.fam-count { opacity: 0.5; font-weight: 400; font-size: 12px; }
 .ind { display: flex; justify-content: space-between; align-items: center; gap: 6px; width: 100%; text-align: left; padding: 7px 10px 7px 24px; background: none; border: none; color: inherit; cursor: pointer; font-size: 13px; }
 .ind:hover, .ind:active { background: var(--bg2); }
 .ind-special { opacity: 0.7; }
-.ind-feed { font-size: 10px; opacity: 0.6; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+.ind-feed { font-size: 12px; opacity: 0.6; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
 
 /* On phones the whole page scrolls, so the picker grows with its content
    instead of being a tiny inner scroll area. The search stays pinned on top. */
