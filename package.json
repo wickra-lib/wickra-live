@@ -17,7 +17,7 @@
   "dependencies": {
     "lightweight-charts": "^5.3.0",
     "vue": "^3.5.46",
-    "wickra-wasm": "^2.2.1"
+    "wickra-wasm": "^2.2.2"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.11",
