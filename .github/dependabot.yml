@@ -1,4 +1,17 @@
 version: 2
+
+# One pull request a month for the whole repository: every entry below joins the group `all`. The schedule and the
+# commit message are the group's -- GitHub refuses a commit-message or a limit in an entry of a group -- and what an
+# entry leaves out is said there by its `ignore`. An entry with a limit of 0 stays outside: security updates alone.
+multi-ecosystem-groups:
+  all:
+    schedule:
+      interval: monthly
+      time: "06:00"
+      timezone: "Etc/UTC"
+    commit-message:
+      prefix: "deps(all)"
+
 updates:
   # The site's own npm dependencies: Vite, Vue and the TypeScript toolchain, the
   # Vite plugin the WASM demo needs, lightweight-charts, `wickra-wasm`
@@ -11,15 +24,10 @@ updates:
   # postcss fixes landed.
   - package-ecosystem: npm
     directory: "/"
-    schedule:
-      interval: monthly
-      time: "06:00"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 10
+    multi-ecosystem-group: all
+    patterns: ["*"]
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "deps(npm)"
     # lightweight-charts 5 removed the per-type series constructors the demo
     # calls (`addCandlestickSeries`, `addLineSeries`); every site in the family
     # draws with the 4.x API. The migration to `addSeries(CandlestickSeries,
@@ -32,29 +40,12 @@ updates:
       # loads; until vue-tsc supports 7 the type-check would break on the bump.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
-    groups:
-      # The wickra packages on their own: a bump to them changes what the demo
-      # computes, so it wants reviewing against the page rather than being
-      # folded into a VitePress patch release.
-      wickra:
-        patterns: ["wickra-wasm"]
-      site:
-        patterns: ["*"]
-        exclude-patterns: ["wickra-wasm"]
 
   # The 3 workflows here (ci, links, refresh-badges) pin their actions by full
   # SHA, which only something watching them will ever move.
   - package-ecosystem: github-actions
     directory: "/"
-    schedule:
-      interval: monthly
-      time: "06:00"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 10
+    multi-ecosystem-group: all
+    patterns: ["*"]
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "deps(actions)"
-    groups:
-      github-actions:
-        patterns: ["*"]
